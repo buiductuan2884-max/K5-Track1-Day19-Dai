@@ -1,0 +1,63 @@
+# Lab ngày 19, Track 1: Prototype Interview
+
+## 1. Case của nhóm
+
+Case 5, Ghi chú: Gom việc từ ghi chú. Giữ từ ngày 17. Danh sách thành viên ở [TEAM.md](TEAM.md).
+
+## 2. Hypothesis Problem
+
+Khi đến lúc cần bắt đầu xử lý hoặc báo cáo một việc đã ghi nhanh từ trước, học viên có thói quen ghi nhanh việc bằng ghi chú, ảnh chụp hoặc tin nhắn gặp khó khi lấy lại đúng việc kèm đủ thông tin để làm tiếp hoặc báo cáo, bởi vì thông tin nằm rải ở nhiều nơi và phần đã ghi quá vắn tắt, thiếu bối cảnh, dẫn đến phải dò nhiều nơi, hỏi lại đồng đội (hoặc hỏi lại AI agent, tốn thêm token) và có thể bắt đầu muộn hơn dự định.
+
+Cách đi từ insight đến giả thuyết và giải pháp ở [BRIEF.md](BRIEF.md).
+
+## 3. Three Solution Options
+
+| Option | Cơ chế hoạt động | Link prototype |
+|---|---|---|
+| A | Người dùng gắn nhãn trạng thái cho từng mục, bảng chỉ lọc mục đã gắn nhãn, không dùng AI | |
+| B | Người dùng chọn nguồn, AI soạn bảng nháp 3 cột, chỉ chỗ thiếu, người dùng duyệt | |
+| C | AI tự quét, lập bảng và đặt nhắc trước, người dùng sửa sau | |
+
+Chi tiết ở [three-option-design-sheet.md](three-option-design-sheet.md).
+
+## 4. Đóng góp của từng thành viên
+
+### Bùi Đức Tuấn, 2A202603902
+
+Option phụ trách:
+
+Đóng góp vào Human–AI Decision Table:
+
+Hỗ trợ đồng đội:
+
+### Bùi Gia Huy, 2A202603525
+
+Option phụ trách:
+
+Đóng góp vào Human–AI Decision Table:
+
+Hỗ trợ đồng đội:
+
+### Đinh Trần Nguyên, 2A202603517
+
+Option phụ trách:
+
+Đóng góp vào Human–AI Decision Table:
+
+Hỗ trợ đồng đội:
+
+## 5. Dữ liệu kiểm thử và bài học
+
+### Phiên của từng người
+
+- [Bùi Đức Tuấn](prototype-feedback-2A202603902.md):
+- [Bùi Gia Huy](prototype-feedback-2A202603525.md):
+- [Đinh Trần Nguyên](prototype-feedback-2A202603517.md):
+
+### Tổng hợp 3 phiên, Next Change và Still Unproven
+
+Chi tiết ở [group-feedback-synthesis.md](group-feedback-synthesis.md).
+
+## 6. AI Support Log
+
+Chi tiết ở [ai-support-log.md](ai-support-log.md).
