@@ -1,8 +1,21 @@
-# Brief lab ngày 19: từ insight đến ba phương án
+# Brief lab ngày 19: từ insight đến prototype
 
-Nhóm Đại, case 5 (ghi chú, gom việc từ ghi chú).
+Nhóm Đại, case 5 (ghi chú, gom việc từ ghi chú). Hạn nộp 23:59 ngày 3/12.
 
-## 1. Insight từ ngày 17
+Prototype: https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd
+
+## 1. Đã chốt gì
+
+| Phần | Đã chốt |
+|---|---|
+| Giả thuyết | Gộp giả thuyết A (khó tìm đúng mục) và B (tìm được nhưng thiếu chi tiết) của ngày 17 |
+| Nhiệm vụ thử | 9:00 sáng, lập báo cáo tiến độ 3 phần Đã làm, Chưa làm, Đang vướng, nộp trước 12:00 |
+| Ba phương án | A gắn nhãn lúc ghi (không AI), B AI soạn nháp theo lệnh, C AI soạn sẵn và nhắc trước |
+| Hình thức | Một tính năng trong app Ghi chú; tin nhắn Zalo đưa vào app bằng nút chia sẻ |
+| Giao diện | Một điện thoại mở app Ghi chú, sau khi so ba hướng giao diện |
+| Parking Lot | Thêm hướng 7 (có người can thiệp khi AI thiếu thông tin) |
+
+## 2. Insight từ ngày 17
 
 | # | Insight | Bằng chứng nguyên văn |
 |---|---|---|
@@ -12,9 +25,9 @@ Nhóm Đại, case 5 (ghi chú, gom việc từ ghi chú).
 
 Lượt của Tuấn: thông tin rải ở nhiều nơi, "mất thời gian đi tìm, đi lục lại" (03:03), có lúc hỏi lại AI agent và tốn thêm token.
 
-Kết luận ngày 17: giả thuyết A (khó tìm đúng mục) chưa đủ bằng chứng, vì thấy công dò tìm nhưng chưa ai kể bị bắt đầu muộn. Giả thuyết B (tìm được nhưng thiếu chi tiết) được ủng hộ trong lượt của Huy. Huy vẫn kịp nộp đúng hạn.
+Kết luận ngày 17: giả thuyết A chưa đủ bằng chứng, vì thấy công dò tìm nhưng chưa ai kể bị bắt đầu muộn. Giả thuyết B được ủng hộ trong lượt của Huy. Huy vẫn kịp nộp đúng hạn.
 
-## 2. Nguyên nhân (giả thuyết)
+## 3. Nguyên nhân (giả thuyết)
 
 | # | Nguyên nhân | Từ đâu |
 |---|---|---|
@@ -26,7 +39,7 @@ Kết luận ngày 17: giả thuyết A (khó tìm đúng mục) chưa đủ b�
 
 Gốc rễ: việc được ghi thành mảnh rời, vắn tắt, ở nhiều chỗ, và không có bước nào ghép chúng lại trước lúc cần.
 
-## 3. Hypothesis Problem
+## 4. Hypothesis Problem
 
 Khi đến lúc cần bắt đầu xử lý hoặc báo cáo một việc đã ghi nhanh từ trước, học viên có thói quen ghi nhanh việc bằng ghi chú, ảnh chụp hoặc tin nhắn gặp khó khi lấy lại đúng việc kèm đủ thông tin để làm tiếp hoặc báo cáo, bởi vì thông tin nằm rải ở nhiều nơi và phần đã ghi quá vắn tắt, thiếu bối cảnh, dẫn đến phải dò nhiều nơi, hỏi lại đồng đội (hoặc hỏi lại AI agent, tốn thêm token) và có thể bắt đầu muộn hơn dự định.
 
@@ -38,11 +51,16 @@ Khi đến lúc cần bắt đầu xử lý hoặc báo cáo một việc đã g
 | Barrier | Thông tin rải nhiều nơi, ghi vắn tắt, thiếu bối cảnh |
 | Consequence | Dò nhiều nơi, hỏi lại người khác, có thể bắt đầu muộn |
 
-Ẩn số cần buổi thử trả lời: khi thông tin được gom lại, người dùng có làm tiếp hoặc báo cáo nhanh hơn không, và họ muốn tự làm hay giao cho AI khâu nào. Phần "bắt đầu muộn" chưa được chứng minh.
+Ẩn số cần buổi thử trả lời:
+- Khi thông tin được gom lại, người dùng có làm tiếp hoặc báo cáo nhanh hơn không.
+- Họ muốn tự làm hay giao cho AI khâu nào.
+- Họ có chịu để AI đọc tin nhắn nhóm chat không.
 
-## 4. Cách chọn ba giải pháp
+Phần "bắt đầu muộn" chưa được chứng minh.
 
-### 4.1 Solution Parking Lot ngày 17
+## 5. Cách chọn ba giải pháp
+
+### 5.1 Solution Parking Lot ngày 17
 
 1. Đọc ghi chú trong ngày, gom việc, đoán hạn và nhắc (AI)
 2. Chuyển ảnh chụp và tin nhắn thoại thành chữ để tìm lại (AI)
@@ -51,7 +69,7 @@ Khi đến lúc cần bắt đầu xử lý hoặc báo cáo một việc đã g
 5. Một sổ duy nhất cho mọi việc, làm xong thì gạch (không AI)
 6. Chia sẻ lịch với người liên quan để họ cùng nhắc (không AI)
 
-### 4.2 Tiêu chí được thêm giải pháp mới (chặng 2)
+### 5.2 Tiêu chí được thêm giải pháp mới (chặng 2)
 
 Đề không cho nghĩ danh sách mới từ đầu. Chỉ được bổ sung khi các ý cũ rơi vào một trong các trường hợp:
 
@@ -60,61 +78,109 @@ Khi đến lúc cần bắt đầu xử lý hoặc báo cáo một việc đã g
 3. Thiếu hẳn một hướng người dùng nắm toàn quyền (User-Led / No-Inference), hoặc hướng có con người can thiệp khi AI bế tắc (Human Escalation).
 4. Không thể tạo thành ba phương án đối lập cùng giải một nhiệm vụ thử.
 
-Nhóm bổ sung theo trường hợp 3: sáu ý cũ có hướng người dùng nắm quyền (ý 3, 4, 5) nhưng không có hướng nào để con người can thiệp khi AI chưa đủ thông tin. Ý 6 có người khác tham gia nhắc, nhưng không gắn với lúc AI bế tắc.
+Nhóm bổ sung theo trường hợp 3. Sáu ý cũ có hướng người dùng nắm quyền (ý 3, 4, 5) nhưng không có hướng nào để con người can thiệp khi AI chưa đủ thông tin. Ý 6 có người khác tham gia nhắc, nhưng không gắn với lúc AI bế tắc.
 
 Hướng 7 (bổ sung): AI ghép các mảnh nằm ở nhiều nơi thành một việc có nguồn, chỉ chỗ còn thiếu và gợi ý hỏi người liên quan.
 
-### 4.3 Tiêu chí chọn ba phương án
+### 5.3 Tiêu chí chọn ba phương án
 
 - Cùng một Hypothesis Problem, cùng người dùng, cùng nhiệm vụ và đích đến.
 - Khác nhau về cơ chế và cách chia quyền giữa người và AI, trải từ không AI đến AI tự làm.
 - Mỗi phương án đánh vào nguyên nhân đã thấy và có ưu thế thật, không dựng phương án yếu để hai phương án kia thắng.
 - Thử được trong khoảng 4 phút mỗi phương án.
 
-### 4.4 Ba phương án
+### 5.4 Ba phương án
 
-| | A: gắn nhãn lúc ghi | B: AI soạn nháp theo lệnh | C: AI gom và đặt nhắc trước |
+| | A: gắn nhãn lúc ghi | B: AI soạn nháp theo lệnh | C: AI soạn sẵn và nhắc trước |
 |---|---|---|---|
 | Từ Parking Lot | Ý 3 | Hướng 7, dựa trên ý 2 và 6 | Ý 1 |
-| Người làm | Gắn nhãn Đã làm, Chưa làm, Đang vướng, sửa, nộp | Chọn nguồn, bấm soạn, sửa, hỏi đồng đội, duyệt | Xem bảng, sửa chỗ sai, nộp |
-| AI làm | Không có | Trích việc, xếp cột, chỉ chỗ thiếu | Tự chọn việc, xếp cột, đặt nhắc |
-| Ưu | Chính xác theo ý người dùng | Giữ quyền kiểm soát, thấy chỗ thiếu | Có sẵn bảng khi mở |
-| Nhược | Tốn công gắn nhãn, quên gắn là sót | Phải biết chọn nguồn, thêm một bước duyệt | Dễ xếp nhầm cột, lẫn việc cá nhân |
+| Trong app | Ghi chú "Báo cáo tiến độ" tự gom các ghi chú đã gắn nhãn; ghi chú nào quên gắn thì không có | Bấm "Soạn báo cáo bằng AI", chọn ghi chú, AI soạn nháp; thiếu chi tiết thì có nút "Hỏi Minh qua Zalo" | Đầu danh sách có sẵn báo cáo AI soạn lúc 08:30 và nhắc nộp 11:00 |
+| Người làm | Mở từng ghi chú để gắn nhãn, sửa, gửi | Chọn ghi chú, đọc, sửa, hỏi Minh, duyệt, gửi | Xem, sửa chỗ sai, gửi |
+| AI làm | Không có | Trích việc, xếp cột, chỉ chỗ thiếu, nêu nguồn | Tự chọn việc, xếp cột, đặt nhắc |
+| Ưu | Chính xác theo ý người dùng | Giữ quyền kiểm soát, thấy chỗ thiếu | Có sẵn báo cáo khi mở |
+| Nhược | Tốn công gắn nhãn, quên gắn là sót | Phải biết chọn ghi chú, thêm một bước duyệt | Dễ xếp nhầm cột, lẫn việc cá nhân |
 | Gỡ nguyên nhân | N5, một phần N1 và N4 | N1, N5, chỉ ra N2, một phần N4 | N1, N4, N5 |
 
 Ý 4 và 5 không được chọn vì cùng cơ chế tự làm bằng tay như A. Ý 2 và 6 được dùng bên trong B.
 
-## 5. Nhiệm vụ thử và dữ liệu mẫu
+## 6. Hình thức và giao diện
 
-9:00 sáng thứ Tư, cần nộp báo cáo tiến độ trước 12:00 dưới dạng bảng 3 cột Đã làm, Chưa làm, Đang vướng. Dữ liệu mẫu tổng hợp: 2 ghi chú, 1 ảnh bảng phân công, 3 tin nhắn nhóm chat.
+Theo đề, đây là một tính năng trong app Ghi chú. App ghi chú không tự đọc được Zalo, nên tin nhắn quan trọng được đưa vào bằng nút "Chia sẻ" của điện thoại.
 
-Đáp án mong đợi: phần mở đầu đã làm; thêm 2 nguồn (ưu tiên báo cáo ngành) chưa làm; chờ số liệu quý 3 của Minh đang vướng.
+Giao diện là một điện thoại mở app Ghi chú. Nhóm đã so ba hướng (hai khung, từng việc một, tin nhắn nháp): https://claude.ai/artifact/Hm3GWdQjjPeanJFL3wfYuh. Hướng hai khung bị bỏ vì người dùng không nhận ra đó là app ghi chú.
+
+## 7. Nhiệm vụ thử và dữ liệu mẫu
+
+Dữ liệu mẫu tổng hợp, nằm trong app Ghi chú:
+- 2 ghi chú chữ: "Xong phần mở đầu: slide 1 đến 3", "Mua nước cam" (việc cá nhân).
+- 1 ảnh chụp bảng phân công, chỉ ghi "thêm 2 nguồn (slide 9)".
+- 2 tin Zalo đã chia sẻ vào app: hạn nộp của Lan, việc Minh chưa gửi số liệu quý 3.
+
+Tin của Minh về loại nguồn **không** được lưu vào app, nên chỗ thiếu là thiếu thật.
+
+Kết quả mong đợi:
+
+| Cột | Nội dung |
+|---|---|
+| Đã làm | Phần mở đầu |
+| Chưa làm | Thêm 2 nguồn; loại nguồn chưa rõ, phải hỏi Minh |
+| Đang vướng | Chờ số liệu quý 3 của Minh |
+
+Sau đó gửi cho nhóm.
 
 ### Tình huống thử lấy từ đâu
 
-Dữ liệu mẫu là tổng hợp (đề cho phép sinh dữ liệu mẫu), nhưng loại tình huống lấy từ ba lượt phỏng vấn ngày 17.
+Dữ liệu là mẫu (đề cho phép sinh dữ liệu mẫu), nhưng loại tình huống lấy từ ba lượt phỏng vấn ngày 17.
 
 | Chi tiết trong prototype | Nguồn |
 |---|---|
 | Phải tổng hợp để báo cáo trước giờ hạn | Lượt của Tuấn: tìm lại trước buổi báo cáo mentor thứ Ba |
 | Cần biết đã làm gì, còn thiếu gì | Lượt của Tuấn (02:58–03:03) |
 | Ảnh chụp bảng phân công ghi vắn tắt | Lượt của Huy |
-| Phải hỏi lại đồng đội về loại nguồn | Lượt của Huy |
-| Tin của Minh về loại nguồn không có trong app, phải hỏi lại | Lượt của Huy: ảnh chỉ ghi vắn tắt, phải nhắn hỏi nhóm |
+| Tìm được vẫn thiếu chi tiết, phải hỏi lại | Lượt của Huy |
+| Thông tin rải ở ghi chú, ảnh, tin nhắn | Lượt của Tuấn và Huy |
 | Là tính năng trong app Ghi chú, tin nhắn đưa vào bằng chia sẻ | Đề case 5; cách đưa tin nhắn vào là nhóm tự chọn |
-| Thông tin rải ở ghi chú, ảnh, nhóm chat | Lượt của Tuấn và Huy |
 | Tên Lan, Minh, slide 9, số liệu quý 3 | Dữ liệu mẫu, tự đặt |
 | Báo cáo đúng 3 cột, có cột "Đang vướng" | Nhóm tự chọn định dạng, chưa có bằng chứng |
 
 Lượt của Nguyên (họp và ghi tiêu đề) không nằm trong tình huống. Nếu người thử của Nguyên chưa từng gặp tình huống này, phiên của họ chỉ dùng để tìm chỗ tương tác bị vấp, không dùng để kết luận giá trị.
 
-## 6. Dự đoán trước khi thử
+## 8. Cách chạy phiên thử (20 phút mỗi người)
+
+Mỗi người dẫn **người mình đã phỏng vấn ở ngày 17**. Mỗi phiên dùng một link thứ tự khác nhau:
+
+| Thứ tự | Link |
+|---|---|
+| A, B, C | https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd#order-ABC |
+| B, C, A | https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd#order-BCA |
+| C, A, B | https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd#order-CAB |
+
+- Phút 0 đến 2: câu bối cảnh.
+- Phút 2 đến 14: người thử tự làm cả ba phương án, khoảng 4 phút mỗi phương án.
+- Phút 14 đến 18: hỏi so sánh.
+- Phút 18 đến 20: ghi phiếu.
+
+Câu hỏi và luật điều phối nằm ở chặng 5 của [three-option-design-sheet.md](three-option-design-sheet.md). Bấm "Đặt lại" ở thanh trên trước mỗi người thử mới.
+
+## 9. Phân công (chưa chốt)
+
+| Thành viên | Phụ trách phương án | Người thử (đã phỏng vấn ngày 17) | Thứ tự | Giờ hẹn |
+|---|---|---|---|---|
+| Bùi Đức Tuấn | | | | |
+| Bùi Gia Huy | | | | |
+| Đinh Trần Nguyên | | | | |
+
+Code prototype do Claude dựng, và đã khai trong `ai-support-log.md`. "Phụ trách" nghĩa là người đó rà, góp ý và trả lời về phương án của mình.
+
+## 10. Dự đoán trước khi thử
 
 B có vẻ khớp bằng chứng nhất vì ghép được việc đã ghi sẵn và chỉ ra chỗ thiếu. Đây là dự đoán. Next Change chỉ chốt sau khi ba người thử, và ba người chưa đủ để gọi là đã kiểm chứng.
 
-## 7. Còn lại
+## 11. Còn lại trước 23:59 ngày 3/12
 
-- Phân công ai phụ trách A, B, C.
-- Mỗi người hẹn người đã phỏng vấn ở ngày 17.
-- Bật link prototype công khai, điền `prototype-link.md`.
-- Mỗi người tự viết phiếu phiên test và phần đóng góp của mình.
+1. Điền bảng phân công ở mục 9.
+2. Mỗi người chạy phiên thử và tự viết `prototype-feedback-MãHọcViên.md`.
+3. Cả nhóm điền `group-feedback-synthesis.md`: quy luật, đúng một Next Change, điều chưa chứng minh.
+4. README mục 4 (đóng góp từng người, tự viết) và mục 5 (dữ liệu thử, bài học).
+5. `ai-support-log.md`: điền cột "Nhóm sửa hoặc bác bỏ", thêm phần dùng AI của Huy và Nguyên.
+6. Gộp vào `main`, mỗi người dán link repo vào Lab Submission.
