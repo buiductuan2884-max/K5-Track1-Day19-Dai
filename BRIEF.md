@@ -90,6 +90,24 @@ Hướng 7 (bổ sung): AI ghép các mảnh nằm ở nhiều nơi thành một
 
 Đáp án mong đợi: phần mở đầu đã làm; thêm 2 nguồn (ưu tiên báo cáo ngành) chưa làm; chờ số liệu quý 3 của Minh đang vướng.
 
+### Tình huống thử lấy từ đâu
+
+Dữ liệu mẫu là tổng hợp (đề cho phép sinh dữ liệu mẫu), nhưng loại tình huống lấy từ ba lượt phỏng vấn ngày 17.
+
+| Chi tiết trong prototype | Nguồn |
+|---|---|
+| Phải tổng hợp để báo cáo trước giờ hạn | Lượt của Tuấn: tìm lại trước buổi báo cáo mentor thứ Ba |
+| Cần biết đã làm gì, còn thiếu gì | Lượt của Tuấn (02:58–03:03) |
+| Ảnh chụp bảng phân công ghi vắn tắt | Lượt của Huy |
+| Phải hỏi lại đồng đội về loại nguồn | Lượt của Huy |
+| Tin của Minh về loại nguồn không có trong app, phải hỏi lại | Lượt của Huy: ảnh chỉ ghi vắn tắt, phải nhắn hỏi nhóm |
+| Là tính năng trong app Ghi chú, tin nhắn đưa vào bằng chia sẻ | Đề case 5; cách đưa tin nhắn vào là nhóm tự chọn |
+| Thông tin rải ở ghi chú, ảnh, nhóm chat | Lượt của Tuấn và Huy |
+| Tên Lan, Minh, slide 9, số liệu quý 3 | Dữ liệu mẫu, tự đặt |
+| Báo cáo đúng 3 cột, có cột "Đang vướng" | Nhóm tự chọn định dạng, chưa có bằng chứng |
+
+Lượt của Nguyên (họp và ghi tiêu đề) không nằm trong tình huống. Nếu người thử của Nguyên chưa từng gặp tình huống này, phiên của họ chỉ dùng để tìm chỗ tương tác bị vấp, không dùng để kết luận giá trị.
+
 ## 6. Dự đoán trước khi thử
 
 B có vẻ khớp bằng chứng nhất vì ghép được việc đã ghi sẵn và chỉ ra chỗ thiếu. Đây là dự đoán. Next Change chỉ chốt sau khi ba người thử, và ba người chưa đủ để gọi là đã kiểm chứng.

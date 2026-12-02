@@ -12,6 +12,8 @@ Cách đi từ insight đến giả thuyết và giải pháp ở [BRIEF.md](BRI
 
 ## 3. Three Solution Options
 
+Hình thức: một tính năng trong app Ghi chú. Tin nhắn quan trọng được đưa vào app bằng nút chia sẻ của điện thoại.
+
 | Option | Cơ chế hoạt động | Link prototype |
 |---|---|---|
 | A | Người dùng gắn nhãn trạng thái cho từng mục, bảng chỉ lọc mục đã gắn nhãn, không dùng AI | |

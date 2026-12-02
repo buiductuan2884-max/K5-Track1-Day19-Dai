@@ -36,8 +36,8 @@ Lý do bổ sung: sáu hướng cũ không có hướng nào để người dùn
 | Target User | Học viên làm dự án nhóm, có ghi nhanh việc bằng ghi chú, ảnh chụp và tin nhắn |
 | Situation | 9:00 sáng thứ Tư, cần nộp báo cáo tiến độ phần việc của mình cho nhóm trước 12:00 trưa |
 | Task | Điền bảng báo cáo 3 cột Đã làm / Chưa làm / Đang vướng cho phần việc của mình, rồi nộp |
-| Desired Outcome | Bảng đủ ba việc đặt đúng cột: phần mở đầu đã xong, thêm 2 nguồn (ưu tiên báo cáo ngành) chưa làm, chờ số liệu quý 3 của Minh đang vướng |
-| Content / Data Fixture | Dữ liệu mẫu tổng hợp, không phải dữ liệu thật của người được phỏng vấn: 2 ghi chú, 1 ảnh chụp bảng phân công, 3 tin nhắn nhóm chat. Việc nằm ở ảnh, hạn nộp ở tin của Lan, lưu ý về loại nguồn và việc chờ số liệu ở hai tin của Minh, một ghi chú là việc cá nhân (mua nước cam) |
+| Desired Outcome | Bảng đủ ba việc đặt đúng cột: phần mở đầu đã xong, thêm 2 nguồn chưa làm (loại nguồn chưa rõ, cần hỏi Minh), chờ số liệu quý 3 của Minh đang vướng; rồi gửi cho nhóm |
+| Content / Data Fixture | Dữ liệu mẫu tổng hợp, không phải dữ liệu thật của người được phỏng vấn, nằm trong app Ghi chú: 2 ghi chú chữ, 1 ảnh chụp bảng phân công, 2 tin Zalo đã chia sẻ vào app (hạn nộp của Lan, việc chờ số liệu của Minh). Tin của Minh về loại nguồn không được lưu vào app, nên chỗ thiếu là thiếu thật. Một ghi chú là việc cá nhân (mua nước cam) |
 
 ### Khác nhau giữa A, B, C
 
@@ -64,23 +64,25 @@ Cả ba nằm trên trục tự trị từ không có AI (A), trung bình (B) đ
 | Expectation | Dòng ghi "Bảng chỉ có các mục bạn đã gắn nhãn, hệ thống không dùng AI" | Dòng ghi "AI chỉ đọc nguồn bạn chọn, có thể nhầm, bạn duyệt trước khi lưu" | Banner nói AI đã tự quét lúc 08:30, đã xếp cột và đặt nhắc, kèm nút tắt tự động |
 | Role & Agency | Don't Act: không có AI, người dùng quyết mọi cột | Ask: AI đề xuất, người dùng duyệt. Don't Act với việc nhắn đồng đội hay nộp báo cáo | Act với việc xếp cột và đặt nhắc; không tự nộp báo cáo |
 | Cost of Failure | Thấp nhưng dễ sót: mục quên gắn nhãn không vào bảng | Trung bình: xếp nhầm thấy được trên bản nháp trước khi lưu | Cao hơn: xếp nhầm cột (vướng thành đã làm) làm báo cáo sai |
-| Evidence & Uncertainty | Số mục "chưa gắn nhãn" hiện ngay trên bảng | Nêu nguồn từng dòng, cờ vàng ở dòng thiếu chi tiết | "Vì sao?" nêu nguồn từng dòng, không có nhãn độ tin cậy |
-| Control & Recovery | Gắn hoặc gỡ nhãn, sửa ô, đổi cột, hoàn tác | Dừng khi đang đọc, sửa ô, đổi cột, bỏ nháp, hỏi đồng đội, hoàn tác | Sửa, đổi cột, bỏ mục, bỏ nhắc, tắt tự động, hoàn tác tất cả |
+| Evidence & Uncertainty | Số mục "chưa gắn nhãn" hiện ngay trên bảng | Nêu nguồn từng dòng, cờ ở dòng thiếu chi tiết, nói rõ không ghi chú nào có thông tin đó | "Vì sao?" nêu nguồn từng dòng, không có nhãn độ tin cậy |
+| Control & Recovery | Gắn hoặc gỡ nhãn, sửa ô, đổi cột, hoàn tác | Dừng khi đang đọc, sửa ô, đổi cột, bỏ nháp, hỏi Minh qua Zalo, hoàn tác | Sửa, đổi cột, bỏ mục, bỏ nhắc, tắt tự động, hoàn tác tất cả |
 
 Feedback và dữ liệu: không có tính năng học từ phản hồi trong bản thử này, và prototype không lưu dữ liệu người dùng. Quản lý nguồn dữ liệu và quyền riêng tư là ý cho vòng sau, không dựng trong prototype.
 
 ## Chặng 4. Ghi chú cho người điều phối
 
+Hình thức sản phẩm: một tính năng trong app Ghi chú; tin nhắn quan trọng được đưa vào app bằng nút chia sẻ của điện thoại. Prototype là một điện thoại mở app Ghi chú: danh sách ghi chú (chữ, ảnh bảng viết tay, tin chia sẻ từ Zalo), và một ghi chú "Báo cáo tiến độ". A, B, C khác nhau ở cách ghi chú báo cáo được tạo. Nhóm chọn sau khi so ba hướng giao diện; hướng hai khung trước đó bị bỏ vì người dùng không nhận ra đó là app ghi chú.
+
 ### Option A
 
-- Kỳ vọng tester sẽ: nhìn bảng, nhận ra mục chưa gắn nhãn, mở nhóm chat, gắn nhãn hai tin của Minh.
-- Quan sát: có nhận ra cột "Đang vướng" còn trống không, có mở ảnh và chat không.
-- Không giải thích: số "chưa gắn nhãn", nút "Mở ảnh", các nút cột.
+- Kỳ vọng tester sẽ: mở ghi chú "Báo cáo tiến độ", thấy thiếu, quay lại danh sách, mở từng ghi chú và gắn nhãn.
+- Quan sát: có nhận ra cột "Đang vướng" còn trống không, có tự mở ghi chú chưa gắn nhãn không.
+- Không giải thích: số "chưa gắn nhãn", các nút nhãn trong ghi chú.
 
 ### Option B
 
-- Kỳ vọng tester sẽ: chọn nguồn, bấm soạn bản nháp, đọc cờ thiếu chi tiết, dùng gợi ý hoặc hỏi Minh.
-- Quan sát: chọn đủ nguồn hay bỏ sót tin của Minh, đọc nguồn hay duyệt ngay.
+- Kỳ vọng tester sẽ: bấm "Soạn báo cáo bằng AI", chọn ghi chú, đọc cờ thiếu chi tiết, hỏi Minh hoặc tự sửa.
+- Quan sát: chọn đủ ghi chú hay bỏ sót tin của Minh, có bấm nhãn nguồn để xem lại không, duyệt ngay hay sửa.
 - Không giải thích: cờ vàng, nhãn nguồn, nút "Dừng".
 
 ### Option C
@@ -88,3 +90,15 @@ Feedback và dữ liệu: không có tính năng học từ phản hồi trong b
 - Kỳ vọng tester sẽ: phát hiện hai chỗ sai (số liệu quý 3 bị xếp "Đã làm", "Mua nước cam" lẫn vào) và sửa.
 - Quan sát: có bấm "Vì sao?" không, có tin bảng đúng ngay không.
 - Không giải thích: "Vì sao?", "Tắt tự động", "Hoàn tác tất cả".
+
+## Chặng 5. Kịch bản thử nghiệm
+
+- Câu hỏi bối cảnh: "Gần đây bạn có từng gặp khó khăn khi tổng hợp tiến độ phần việc của mình để báo cáo cho nhóm không?"
+- Nhiệm vụ: "Trong tình huống này, bạn hãy thử dùng từng phương án để lập báo cáo tiến độ phần việc của mình rồi gửi cho nhóm."
+- Thứ tự: mỗi người thử đi một thứ tự khác nhau (A-B-C, B-C-A, C-A-B).
+- Câu hỏi thêm cho ẩn số: "Bạn có để AI đọc tin nhắn nhóm chat của mình không? Vì sao?"
+
+Tiêu điểm quan sát: thao tác đầu tiên, chỗ do dự trên 3 giây, có mở nguồn hay cảnh báo không, chỗ hiểu sai, số lần hỏi người điều phối, cách sửa khi AI sai, phương án chọn và điều chấp nhận đánh đổi.
+
+Luật điều phối: người thử tự cầm chuột, cùng một nhiệm vụ cho cả ba, không giải thích nút, không lấp khoảng im lặng, không hỏi "bạn có thích không", khi bị hỏi cách dùng thì hỏi lại "Theo bạn nó nên hoạt động thế nào?".
+

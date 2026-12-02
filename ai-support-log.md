@@ -8,3 +8,9 @@
 | Bùi Đức Tuấn | Claude | Phân tích nguyên nhân gốc và dựng lại ba phương án theo thời điểm can thiệp | Chuỗi nguyên nhân từ ba lượt phỏng vấn, ba phương án A/B/C mới, bản phối xem thử | |
 | Bùi Đức Tuấn | Claude | Đổi sang tình huống báo cáo 3 cột theo lựa chọn của nhóm, dựng lại prototype A/B/C | Giả thuyết cập nhật, bảng dữ liệu mẫu tổng hợp, ba prototype chạy được trên một trang HTML | |
 | Bùi Đức Tuấn | Claude | Viết brief cho nhóm | Tóm tắt insight, nguyên nhân, giả thuyết, tiêu chí chọn giải pháp; điền README mục 2 và 3 | |
+| Bùi Đức Tuấn | Claude | Làm giao diện cho prototype | Bố cục, màu cột, thanh bước, thẻ nguồn; luồng và dữ liệu giữ nguyên | |
+| Bùi Đức Tuấn | Claude | Dựng lại giao diện theo hướng hai khung | Ba hướng giao diện nháp, nhóm chọn hướng hai khung có ảnh bảng; áp cho A, B, C | |
+| Bùi Đức Tuấn | Claude | Rà lại prototype và bổ sung đối chiếu tình huống | A phân biệt mục đã gắn lúc ghi và mục quên gắn; B, C bấm nguồn để đối chiếu; bảng nguồn gốc tình huống trong BRIEF | |
+| Bùi Đức Tuấn | Claude | Dựng ba hướng giao diện để so | Ba prototype giao diện cùng dữ liệu phương án B và bảng so sánh; nhóm chọn hai khung kèm ảnh bảng | |
+| Bùi Đức Tuấn | Claude | Dựng lại prototype thành app Ghi chú | Một điện thoại mở app Ghi chú cho A, B, C; cập nhật design sheet, BRIEF, README theo hình thức tính năng trong app ghi chú | |
+| Bùi Đức Tuấn | Claude | Đăng prototype và ghi kịch bản thử | Hai trang artifact, link trong prototype-link.md, mục chặng 5 trong design sheet | |
