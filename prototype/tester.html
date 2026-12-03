@@ -113,7 +113,9 @@ button.card.ai { border:1.5px solid #d8cff7; }
 .it textarea:focus { border-color:var(--gold); background:#fff; }
 .it p { font-size:16px; padding:2px 4px; }
 .it .mt { display:flex; gap:6px; flex-wrap:wrap; align-items:center; margin-top:4px; }
-.it select { font-size:13.5px; min-height:34px; border:1px solid #d9d9de; border-radius:10px; padding:2px 6px; background:#fff; }
+.seg { display:inline-flex; background:#e9e9ee; border-radius:9px; padding:2px; gap:2px; }
+.seg button { border:0; background:transparent; border-radius:7px; padding:5px 10px; font-size:13px; min-height:30px; color:#3c3c43; }
+.seg button.on { background:#fff; color:#000; font-weight:600; box-shadow:0 1px 3px rgba(0,0,0,.15); }
 .srcb { border:0; background:#eef3ff; color:#2f5fc4; border-radius:99px; padding:3px 10px; font-size:12.5px; font-weight:600; min-height:30px; }
 .stk { margin-top:8px; padding-top:8px; border-top:1px dashed var(--sep); }
 .stk textarea { border:1px solid #d9d9de; background:#fff; font-size:14.5px; min-height:34px; }
@@ -455,7 +457,7 @@ function rowHtml(r, k, editable, extraMeta) {
   const stuck = r.col === 2 ? `<div class="stk"><div class="lbl">Đang vướng gì? (không bắt buộc)</div><textarea rows="1" data-r="why" data-k="${k}" data-id="${r.id}" aria-label="Đang vướng gì">${esc(r.why || '')}</textarea>
     <div class="lbl">Hạn kế tiếp (không bắt buộc)</div><div class="chips">${DUES.map(d => `<button class="chip ${r.due === d ? 'on' : ''}" data-a="due" data-k="${k}" data-id="${r.id}" data-v="${d}">${d}</button>`).join('')}${r.due ? `<button class="lk" data-a="due" data-k="${k}" data-id="${r.id}" data-v="">Bỏ hạn</button>` : ''}</div></div>` : '';
   return `<div class="it" style="--c:${TONE[r.col] || '#999'}"><textarea rows="1" data-r="text" data-k="${k}" data-id="${r.id}" aria-label="Nội dung việc">${esc(r.text)}</textarea>${flag}
-    <div class="mt">${extraMeta || ''}<select data-col data-k="${k}" data-id="${r.id}" aria-label="Chuyển cột">${COLS.map((c, i) => `<option value="${i}" ${r.col === i ? 'selected' : ''}>${c}</option>`).join('')}</select></div>${stuck}</div>`;
+    <div class="mt">${extraMeta || ''}<div class="seg" role="group" aria-label="Chuyển cột">${COLS.map((c, i) => `<button class="${r.col === i ? 'on' : ''}" data-a="col" data-k="${k}" data-id="${r.id}" data-v="${i}" aria-pressed="${r.col === i}">${c}</button>`).join('')}</div></div>${stuck}</div>`;
 }
 const sections = (rows, fn) => COLS.map((c, ci) => { const l = rows.filter(r => r.col === ci); return `<section class="sec" style="--c:${TONE[ci]}"><h2>${c}</h2>${l.length ? l.map(fn).join('') : '<div class="empty">Chưa có mục nào</div>'}</section>`; }).join('');
 
@@ -607,6 +609,7 @@ function act(a, el) {
     case 'cRemind': C.remind = false; break;
     case 'cUndo': S.C = freshC(); break;
     case 'due': getRow(el.dataset.k, id).set('due', v); break;
+    case 'col': if (el.dataset.k === 'A') setStatus(id, +v); else getRow(el.dataset.k, id).set('col', +v); break;
     case 'review': if (isAsk(k)) B.stage = 'saved'; S.screen = 'res'; break;
     case 'resBack': S.screen = k === 'A' ? 'list' : 'report'; if (k === 'A') S.folder = 'smart'; break;
     case 'send2': S.completed[k] = true; S.screen = 'done'; break;
@@ -627,11 +630,6 @@ document.addEventListener('input', e => {
 document.addEventListener('change', e => {
   const t = e.target, k = cur();
   if (t.dataset.sel) { (k === 'A' ? S.A : S[k]).sel[t.dataset.sel] = t.checked; render(); }
-  else if (t.hasAttribute('data-col')) {
-    const kk = t.dataset.k, col = +t.value;
-    if (kk === 'A') setStatus(t.dataset.id, col); else getRow(kk, t.dataset.id).set('col', col);
-    render();
-  }
 });
 function boot() {
   route(); resetAll();
