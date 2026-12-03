@@ -4,9 +4,9 @@ Cho nhóm và giảng viên (có tên A, B, C và màn chọn phương án): htt
 
 | Option | Người dựng | Link |
 |---|---|---|
-| A | | https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd#only-A |
-| B | | https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd#only-B |
-| C | | https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd#only-C |
+| A | Claude dựng, cả nhóm rà | https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd#only-A |
+| B | Claude dựng, cả nhóm rà | https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd#only-B |
+| C | Claude dựng, cả nhóm rà | https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd#only-C |
 
 Cho người thử (không hiện tên phương án, chỉ "Cách 1, 2, 3"): https://claude.ai/artifact/FRZA441pvbXSDUk12gpyNa
 

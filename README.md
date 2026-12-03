@@ -16,9 +16,9 @@ Hình thức: một tính năng trong app Ghi chú. Tin nhắn quan trọng đư
 
 | Option | Cơ chế hoạt động | Link prototype |
 |---|---|---|
-| A | Người dùng gắn nhãn trạng thái cho từng mục, bảng chỉ lọc mục đã gắn nhãn, không dùng AI | |
-| B | Người dùng chọn nguồn, AI soạn bảng nháp 3 cột, chỉ chỗ thiếu, người dùng duyệt | |
-| C | AI tự quét, lập bảng và đặt nhắc trước, người dùng sửa sau | |
+| A | Người dùng gắn nhãn trạng thái cho từng mục, bảng chỉ lọc mục đã gắn nhãn, không dùng AI | [Mở A](https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd#only-A) |
+| B | Người dùng chọn nguồn, AI soạn bảng nháp 3 cột, chỉ chỗ thiếu, người dùng duyệt | [Mở B](https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd#only-B) |
+| C | AI tự quét, lập bảng và đặt nhắc trước, người dùng sửa sau | [Mở C](https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd#only-C) |
 
 Chi tiết ở [three-option-design-sheet.md](three-option-design-sheet.md).
 
