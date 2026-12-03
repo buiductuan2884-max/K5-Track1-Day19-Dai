@@ -15,3 +15,5 @@
 | Bùi Đức Tuấn | Claude | Dựng lại prototype thành app Ghi chú | Một điện thoại mở app Ghi chú cho A, B, C; cập nhật design sheet, BRIEF, README theo hình thức tính năng trong app ghi chú | |
 | Bùi Đức Tuấn | Claude | Đăng prototype và ghi kịch bản thử | Hai trang artifact, link trong prototype-link.md, mục chặng 5 trong design sheet | |
 | Bùi Đức Tuấn | Claude | Dựng lại prototype theo app Ghi chú thật và tạo link cho người thử | 16 ghi chú nhiều nguồn, thư mục thông minh, AI phân loại thư mục, ô Đang vướng và hạn kế tiếp, bản không hiện tên phương án; cập nhật design sheet, BRIEF, link | |
+| Bùi Đức Tuấn | Claude | Đối chiếu ghi chép phiên thử với phiếu quan sát và gộp thành feedback | Danh sách câu hỏi bổ sung (file nháp, không nộp); gộp câu trả lời của Tuấn vào prototype-feedback-2A202603902.md; gợi ý ba cách viết Next Change từ ý "đổi cách gắn nhãn" của Tuấn, Tuấn chọn cách (a) | |
+| Bùi Đức Tuấn | Claude | Đổi ô chọn cột thành nút gạt kiểu iOS | Prototype và link người thử | |
