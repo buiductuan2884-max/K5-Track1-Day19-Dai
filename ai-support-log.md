@@ -14,3 +14,4 @@
 | Bùi Đức Tuấn | Claude | Dựng ba hướng giao diện để so | Ba prototype giao diện cùng dữ liệu phương án B và bảng so sánh; nhóm chọn hai khung kèm ảnh bảng | |
 | Bùi Đức Tuấn | Claude | Dựng lại prototype thành app Ghi chú | Một điện thoại mở app Ghi chú cho A, B, C; cập nhật design sheet, BRIEF, README theo hình thức tính năng trong app ghi chú | |
 | Bùi Đức Tuấn | Claude | Đăng prototype và ghi kịch bản thử | Hai trang artifact, link trong prototype-link.md, mục chặng 5 trong design sheet | |
+| Bùi Đức Tuấn | Claude | Dựng lại prototype theo app Ghi chú thật và tạo link cho người thử | 16 ghi chú nhiều nguồn, thư mục thông minh, AI phân loại thư mục, ô Đang vướng và hạn kế tiếp, bản không hiện tên phương án; cập nhật design sheet, BRIEF, link | |

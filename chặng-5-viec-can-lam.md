@@ -16,7 +16,7 @@
 
 **Câu hỏi bối cảnh duy nhất:** “Gần đây bạn có từng gặp khó khăn khi tổng hợp tiến độ phần việc của mình để báo cáo cho nhóm không?” (Tối đa 2 phút đầu.)
 
-**Dẫn nhập:** “Hãy tưởng tượng bây giờ là 9 giờ sáng thứ Tư. Bạn cần gửi cho nhóm báo cáo tiến độ phần việc của mình trước 12 giờ trưa. Thông tin liên quan đang nằm trong app Ghi chú.”
+**Dẫn nhập:** “Hãy tưởng tượng bây giờ là 9 giờ sáng thứ Năm 3/12. Bạn cần gửi cho nhóm báo cáo tiến độ phần việc của mình trước 12 giờ trưa. Thông tin liên quan đang nằm trong app Ghi chú.”
 
 **Nhiệm vụ chung:** “Trong tình huống này, hãy dùng từng phương án để lập báo cáo tiến độ phần việc của mình với các mục được đặt đúng vào Đã làm, Chưa làm và Đang vướng, rồi gửi báo cáo cho nhóm.”
 

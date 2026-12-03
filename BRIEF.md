@@ -2,7 +2,9 @@
 
 Nhóm Đại, case 5 (ghi chú, gom việc từ ghi chú). Hạn nộp 23:59 ngày 3/12.
 
-Prototype: https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd
+Prototype cho nhóm (có tên A, B, C): https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd
+
+Prototype cho người thử (không hiện tên phương án): https://claude.ai/artifact/FRZA441pvbXSDUk12gpyNa
 
 ## 1. Đã chốt gì
 
@@ -91,14 +93,14 @@ Hướng 7 (bổ sung): AI ghép các mảnh nằm ở nhiều nơi thành một
 
 ### 5.4 Ba phương án
 
-| | A: gắn nhãn lúc ghi | B: AI soạn nháp theo lệnh | C: AI soạn sẵn và nhắc trước |
+| | A: gắn thẻ lúc ghi | B: AI soạn nháp theo lệnh | C: AI tự sắp xếp và soạn sẵn |
 |---|---|---|---|
 | Từ Parking Lot | Ý 3 | Hướng 7, dựa trên ý 2 và 6 | Ý 1 |
-| Trong app | Ghi chú "Báo cáo tiến độ" tự gom các ghi chú đã gắn nhãn; ghi chú nào quên gắn thì không có | Bấm "Soạn báo cáo bằng AI", chọn ghi chú, AI soạn nháp; thiếu chi tiết thì có nút "Hỏi Minh qua Zalo" | Đầu danh sách có sẵn báo cáo AI soạn lúc 08:30 và nhắc nộp 11:00 |
-| Người làm | Mở từng ghi chú để gắn nhãn, sửa, gửi | Chọn ghi chú, đọc, sửa, hỏi Minh, duyệt, gửi | Xem, sửa chỗ sai, gửi |
-| AI làm | Không có | Trích việc, xếp cột, chỉ chỗ thiếu, nêu nguồn | Tự chọn việc, xếp cột, đặt nhắc |
+| Trong app | Gắn thẻ cho ghi chú (từng cái hoặc chọn nhiều), tạo Thư mục thông minh lọc theo thẻ, báo cáo gom theo thẻ trạng thái | Bấm "Soạn báo cáo bằng AI", chọn ghi chú (có Chọn tất cả), AI soạn nháp | AI đã xếp ghi chú vào thư mục Nhóm Marketing, Kinh tế vi mô, Cá nhân và soạn sẵn báo cáo, nhắc nộp 11:00 |
+| Người làm | Gắn thẻ, tạo thư mục, sửa câu chữ, gửi | Chọn ghi chú, sửa, xác nhận hạn đã qua, hỏi Minh, duyệt, gửi | Trả lời các câu AI hỏi lại, chuyển thư mục nếu sai, gửi |
+| AI làm | Không có | Phân loại mục đích, bỏ việc cá nhân, trích việc, xếp cột, chỉ chỗ thiếu | Phân loại, xếp thư mục, soạn báo cáo, đặt nhắc, đánh dấu chỗ chưa chắc |
 | Ưu | Chính xác theo ý người dùng | Giữ quyền kiểm soát, thấy chỗ thiếu | Có sẵn báo cáo khi mở |
-| Nhược | Tốn công gắn nhãn, quên gắn là sót | Phải biết chọn ghi chú, thêm một bước duyệt | Dễ xếp nhầm cột, lẫn việc cá nhân |
+| Nhược | Tốn công gắn thẻ, quên gắn là sót, câu chữ thô | Phải chọn ghi chú, thêm một bước duyệt | Phải tin AI đọc hết ghi chú, dễ duyệt lướt |
 | Gỡ nguyên nhân | N5, một phần N1 và N4 | N1, N5, chỉ ra N2, một phần N4 | N1, N4, N5 |
 
 Ý 4 và 5 không được chọn vì cùng cơ chế tự làm bằng tay như A. Ý 2 và 6 được dùng bên trong B.
@@ -111,22 +113,17 @@ Giao diện là một điện thoại mở app Ghi chú. Nhóm đã so ba hướ
 
 ## 7. Nhiệm vụ thử và dữ liệu mẫu
 
-Dữ liệu mẫu tổng hợp, nằm trong app Ghi chú:
-- 2 ghi chú chữ: "Xong phần mở đầu: slide 1 đến 3", "Mua nước cam" (việc cá nhân).
-- 1 ảnh chụp bảng phân công, chỉ ghi "thêm 2 nguồn (slide 9)".
-- 2 tin Zalo đã chia sẻ vào app: hạn nộp của Lan, việc Minh chưa gửi số liệu quý 3.
-
-Tin của Minh về loại nguồn **không** được lưu vào app, nên chỗ thiếu là thiếu thật.
+Hôm nay là thứ Năm 3/12, 9:00 sáng; báo cáo nộp trước 12:00. Dữ liệu mẫu tổng hợp, không phải dữ liệu thật của người được phỏng vấn: 16 ghi chú trong app Ghi chú, rải từ 25/10 đến hôm qua (hôm nay thứ Năm 3/12), từ ghi chú chữ, ảnh chụp bảng, ghi âm đã chuyển chữ, và tin chia sẻ từ Zalo, Messenger, Discord. Gồm việc nhóm Marketing, một bài tập môn khác, việc cá nhân, một ghi chú lẫn việc nhóm với việc cá nhân, một ý tưởng không phải việc, và một ghi chú cũ có hạn 2/12 đã qua. Tin của Minh về loại nguồn không có trong app.
 
 Kết quả mong đợi:
 
 | Cột | Nội dung |
 |---|---|
-| Đã làm | Phần mở đầu |
-| Chưa làm | Thêm 2 nguồn; loại nguồn chưa rõ, phải hỏi Minh |
-| Đang vướng | Chờ số liệu quý 3 của Minh |
+| Đã làm | Phần mở đầu (slide 1 đến 3); đã gửi Minh link khảo sát |
+| Chưa làm | Thêm 2 nguồn slide 9 (loại nguồn chưa rõ); hoàn thiện slide 9 (hạn 5/12); gửi Lan slide 4 đến 6 |
+| Đang vướng | Chờ số liệu quý 3 của Minh; chưa rõ loại nguồn, cần hỏi Minh |
 
-Sau đó gửi cho nhóm.
+Ghi chú có hạn 2/12 đã qua phải được hỏi lại là xong hay chưa. Việc cá nhân, bài tập môn khác, lịch họp và ý tưởng không vào báo cáo. Mục Đang vướng có thể ghi thêm "đang vướng gì" và "hạn kế tiếp".
 
 ### Tình huống thử lấy từ đâu
 
@@ -147,13 +144,13 @@ Lượt của Nguyên (họp và ghi tiêu đề) không nằm trong tình huố
 
 ## 8. Cách chạy phiên thử (20 phút mỗi người)
 
-Mỗi người dẫn **người mình đã phỏng vấn ở ngày 17**. Mỗi phiên dùng một link thứ tự khác nhau:
+Mỗi người dẫn **người mình đã phỏng vấn ở ngày 17**, dùng link cho người thử (không hiện tên phương án), mỗi phiên một thứ tự:
 
-| Thứ tự | Link |
-|---|---|
-| A, B, C | https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd#order-ABC |
-| B, C, A | https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd#order-BCA |
-| C, A, B | https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd#order-CAB |
+| Phiên | Thứ tự | Link |
+|---|---|---|
+| 1 | A, B, C | https://claude.ai/artifact/FRZA441pvbXSDUk12gpyNa#s1 |
+| 2 | B, C, A | https://claude.ai/artifact/FRZA441pvbXSDUk12gpyNa#s2 |
+| 3 | C, A, B | https://claude.ai/artifact/FRZA441pvbXSDUk12gpyNa#s3 |
 
 - Phút 0 đến 2: câu bối cảnh.
 - Phút 2 đến 14: người thử tự làm cả ba phương án, khoảng 4 phút mỗi phương án.
