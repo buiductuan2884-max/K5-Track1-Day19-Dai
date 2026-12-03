@@ -52,9 +52,9 @@ Hỗ trợ đồng đội:
 
 ### Phiên của từng người
 
-- [Bùi Đức Tuấn](prototype-feedback-2A202603902.md):
+- [Bùi Đức Tuấn](prototype-feedback-2A202603902.md): thứ tự A, B, C; người thử chọn C, chấp nhận AI tham gia toàn bộ ghi chú để ít bước, lo AI xếp sai ghi chú cá nhân và API key.
 - [Bùi Gia Huy](prototype-feedback-2A202603525.md):
-- [Đinh Trần Nguyên](prototype-feedback-2A202603517.md):
+- [Đinh Trần Nguyên](prototype-feedback-2A202603517.md): thứ tự A, B, C; người thử chọn B để giữ quyền kiểm soát, chấp nhận thêm bước chọn và rà bản nháp.
 
 ### Tổng hợp 3 phiên, Next Change và Still Unproven
 

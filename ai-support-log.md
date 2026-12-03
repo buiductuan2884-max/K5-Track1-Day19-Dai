@@ -2,18 +2,19 @@
 
 | Người dùng | Công cụ | Mục đích | AI tạo ra | Nhóm sửa hoặc bác bỏ |
 |---|---|---|---|---|
-| Bùi Đức Tuấn | Claude | Chuẩn bị trước buổi lab | Khung file repo theo đề, gom tài liệu ngày 17 | |
-| Bùi Đức Tuấn | Claude | Đề xuất chặng 1 đến 3 | Hypothesis Problem gộp giả thuyết A và B, ba phương án A/B/C, Human–AI Decision Table | |
-| Bùi Đức Tuấn | Claude | Dựng prototype | Một trang HTML chạy cả ba phương án, dữ liệu mẫu và kết quả AI dựng sẵn, nút hoàn tác và về màn hình đầu | |
-| Bùi Đức Tuấn | Claude | Phân tích nguyên nhân gốc và dựng lại ba phương án theo thời điểm can thiệp | Chuỗi nguyên nhân từ ba lượt phỏng vấn, ba phương án A/B/C mới, bản phối xem thử | |
-| Bùi Đức Tuấn | Claude | Đổi sang tình huống báo cáo 3 cột theo lựa chọn của nhóm, dựng lại prototype A/B/C | Giả thuyết cập nhật, bảng dữ liệu mẫu tổng hợp, ba prototype chạy được trên một trang HTML | |
-| Bùi Đức Tuấn | Claude | Viết brief cho nhóm | Tóm tắt insight, nguyên nhân, giả thuyết, tiêu chí chọn giải pháp; điền README mục 2 và 3 | |
-| Bùi Đức Tuấn | Claude | Làm giao diện cho prototype | Bố cục, màu cột, thanh bước, thẻ nguồn; luồng và dữ liệu giữ nguyên | |
-| Bùi Đức Tuấn | Claude | Dựng lại giao diện theo hướng hai khung | Ba hướng giao diện nháp, nhóm chọn hướng hai khung có ảnh bảng; áp cho A, B, C | |
-| Bùi Đức Tuấn | Claude | Rà lại prototype và bổ sung đối chiếu tình huống | A phân biệt mục đã gắn lúc ghi và mục quên gắn; B, C bấm nguồn để đối chiếu; bảng nguồn gốc tình huống trong BRIEF | |
-| Bùi Đức Tuấn | Claude | Dựng ba hướng giao diện để so | Ba prototype giao diện cùng dữ liệu phương án B và bảng so sánh; nhóm chọn hai khung kèm ảnh bảng | |
-| Bùi Đức Tuấn | Claude | Dựng lại prototype thành app Ghi chú | Một điện thoại mở app Ghi chú cho A, B, C; cập nhật design sheet, BRIEF, README theo hình thức tính năng trong app ghi chú | |
-| Bùi Đức Tuấn | Claude | Đăng prototype và ghi kịch bản thử | Hai trang artifact, link trong prototype-link.md, mục chặng 5 trong design sheet | |
-| Bùi Đức Tuấn | Claude | Dựng lại prototype theo app Ghi chú thật và tạo link cho người thử | 16 ghi chú nhiều nguồn, thư mục thông minh, AI phân loại thư mục, ô Đang vướng và hạn kế tiếp, bản không hiện tên phương án; cập nhật design sheet, BRIEF, link | |
-| Bùi Đức Tuấn | Claude | Đối chiếu ghi chép phiên thử với phiếu quan sát và gộp thành feedback | Danh sách câu hỏi bổ sung (file nháp, không nộp); gộp câu trả lời của Tuấn vào prototype-feedback-2A202603902.md; gợi ý ba cách viết Next Change từ ý "đổi cách gắn nhãn" của Tuấn, Tuấn chọn cách (a) | |
-| Bùi Đức Tuấn | Claude | Đổi ô chọn cột thành nút gạt kiểu iOS | Prototype và link người thử | |
+| Bùi Đức Tuấn | Claude | Chuẩn bị trước buổi lab | Khung file repo theo đề, gom tài liệu ngày 17 | Giữ khung file; nội dung từng file do nhóm viết |
+| Bùi Đức Tuấn | Claude | Đề xuất chặng 1 đến 3 | Hypothesis Problem gộp giả thuyết A và B, ba phương án A/B/C, Human–AI Decision Table | Tuấn bác bản đầu vì chưa phân tích gốc rễ, yêu cầu làm lại ba phương án có ưu, nhược, nguyên nhân rồi mới chọn |
+| Bùi Đức Tuấn | Claude | Dựng prototype | Một trang HTML chạy cả ba phương án, dữ liệu mẫu và kết quả AI dựng sẵn, nút hoàn tác và về màn hình đầu | Bác bản prototype đầu, làm lại sau khi chốt phân tích gốc rễ |
+| Bùi Đức Tuấn | Claude | Phân tích nguyên nhân gốc và dựng lại ba phương án theo thời điểm can thiệp | Chuỗi nguyên nhân từ ba lượt phỏng vấn, ba phương án A/B/C mới, bản phối xem thử | Tuấn chốt gộp giả thuyết A và B, chọn trộn các phương án, thêm hướng 7 vào Parking Lot, hướng 2 chỉ dùng ở B |
+| Bùi Đức Tuấn | Claude | Đổi sang tình huống báo cáo 3 cột theo lựa chọn của nhóm, dựng lại prototype A/B/C | Giả thuyết cập nhật, bảng dữ liệu mẫu tổng hợp, ba prototype chạy được trên một trang HTML | Nhóm tự chọn tình huống báo cáo 3 cột; Tuấn thêm nút "về phương án" cho prototype |
+| Bùi Đức Tuấn | Claude | Viết brief cho nhóm | Tóm tắt insight, nguyên nhân, giả thuyết, tiêu chí chọn giải pháp; điền README mục 2 và 3 | Nhóm thống nhất bám luồng này; Tuấn yêu cầu viết lại brief, để trống bảng phân công |
+| Bùi Đức Tuấn | Claude | Làm giao diện cho prototype | Bố cục, màu cột, thanh bước, thẻ nguồn; luồng và dữ liệu giữ nguyên | Tuấn chê giao diện xấu, yêu cầu rà lại theo playbook UI/UX |
+| Bùi Đức Tuấn | Claude | Dựng lại giao diện theo hướng hai khung | Ba hướng giao diện nháp, nhóm chọn hướng hai khung có ảnh bảng; áp cho A, B, C | Bác bố cục hai khung vì không giống app ghi chú, chuyển sang một điện thoại |
+| Bùi Đức Tuấn | Claude | Rà lại prototype và bổ sung đối chiếu tình huống | A phân biệt mục đã gắn lúc ghi và mục quên gắn; B, C bấm nguồn để đối chiếu; bảng nguồn gốc tình huống trong BRIEF | Giữ; Tuấn hỏi lại việc dùng tình huống ngoài 3 người phỏng vấn, dữ liệu được ghi rõ là mẫu |
+| Bùi Đức Tuấn | Claude | Dựng ba hướng giao diện để so | Ba prototype giao diện cùng dữ liệu phương án B và bảng so sánh; nhóm chọn hai khung kèm ảnh bảng | Chọn hướng H1 trộn ảnh bảng của H2, bỏ H3 |
+| Bùi Đức Tuấn | Claude | Dựng lại prototype thành app Ghi chú | Một điện thoại mở app Ghi chú cho A, B, C; cập nhật design sheet, BRIEF, README theo hình thức tính năng trong app ghi chú | Tuấn đổi màn hoàn thành: quay lại Ghi chú thay vì màn chờ |
+| Bùi Đức Tuấn | Claude | Đăng prototype và ghi kịch bản thử | Hai trang artifact, link trong prototype-link.md, mục chặng 5 trong design sheet | Nguyên sửa lại kịch bản chặng 5 |
+| Bùi Đức Tuấn | Claude | Dựng lại prototype theo app Ghi chú thật và tạo link cho người thử | 16 ghi chú nhiều nguồn, thư mục thông minh, AI phân loại thư mục, ô Đang vướng và hạn kế tiếp, bản không hiện tên phương án; cập nhật design sheet, BRIEF, link | Tuấn yêu cầu AI tách việc cá nhân và ghi chú trộn, xử lý hạn cũ, thêm nguồn Discord/Messenger; luồng mở máy chỉ ở cách đầu; bản người thử không lộ tên A/B/C |
+| Bùi Đức Tuấn | Claude | Đối chiếu ghi chép phiên thử với phiếu quan sát và gộp thành feedback | Danh sách câu hỏi bổ sung (file nháp, không nộp); gộp câu trả lời của Tuấn vào prototype-feedback-2A202603902.md; gợi ý ba cách viết Next Change từ ý "đổi cách gắn nhãn" của Tuấn, Tuấn chọn cách (a) | Tuấn tự trả lời mọi câu hỏi và chọn Next Change (a); bỏ một câu suy luận Tuấn không nói |
+| Bùi Đức Tuấn | Claude | Đổi ô chọn cột thành nút gạt kiểu iOS | Prototype và link người thử | Tuấn phát hiện ô chọn cột trông như Windows, yêu cầu sửa |
+| Bùi Đức Tuấn | Claude | Tổng hợp hai phiên thử và điền log | Bảng so sánh trong group-feedback-synthesis.md, dòng tóm tắt phiên trong README mục 5, cột sửa hoặc bác bỏ của log này, lấy từ file feedback của Tuấn và Nguyên | |
