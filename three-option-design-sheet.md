@@ -34,7 +34,7 @@ Lý do bổ sung: sáu hướng cũ không có hướng nào để người dùn
 | Thành phần | Quyết định chung |
 |---|---|
 | Target User | Học viên làm dự án nhóm, có ghi nhanh việc bằng ghi chú, ảnh chụp và tin nhắn |
-| Situation | 9:00 sáng thứ Tư, cần nộp báo cáo tiến độ phần việc của mình cho nhóm trước 12:00 trưa |
+| Situation | 9:00 sáng thứ Năm 3/12, cần nộp báo cáo tiến độ phần việc của mình cho nhóm trước 12:00 trưa |
 | Task | Điền bảng báo cáo 3 cột Đã làm / Chưa làm / Đang vướng cho phần việc của mình, rồi nộp |
 | Desired Outcome | Báo cáo chỉ có việc nhóm Marketing, đặt đúng cột: Đã làm (phần mở đầu, đã gửi link khảo sát); Chưa làm (thêm 2 nguồn slide 9, hoàn thiện slide 9 hạn 5/12, gửi Lan slide 4 đến 6); Đang vướng (chờ số liệu quý 3 của Minh, chưa rõ loại nguồn); xử lý ghi chú quá hạn 2/12; không lẫn việc cá nhân; rồi gửi cho nhóm |
 | Content / Data Fixture | Dữ liệu mẫu tổng hợp, không phải dữ liệu thật của người được phỏng vấn: 16 ghi chú trong app Ghi chú, rải từ 25/10 đến hôm qua (hôm nay thứ Năm 3/12), từ ghi chú chữ, ảnh chụp bảng, ghi âm đã chuyển chữ, và tin chia sẻ từ Zalo, Messenger, Discord. Gồm việc nhóm Marketing, một bài tập môn khác, việc cá nhân, một ghi chú lẫn việc nhóm với việc cá nhân, một ý tưởng không phải việc, và một ghi chú cũ có hạn 2/12 đã qua. Tin của Minh về loại nguồn không có trong app |
@@ -95,12 +95,12 @@ Link điều phối (có tên A, B, C): https://claude.ai/artifact/MGW2K94DSxCLL
 
 ## Chặng 5. Kịch bản thử nghiệm
 
-- Câu hỏi bối cảnh: "Gần đây bạn có từng gặp khó khăn khi tổng hợp tiến độ phần việc của mình để báo cáo cho nhóm không?"
-- Nhiệm vụ: "Trong tình huống này, bạn hãy thử dùng từng phương án để lập báo cáo tiến độ phần việc của mình rồi gửi cho nhóm."
-- Thứ tự: mỗi người thử đi một thứ tự khác nhau (A-B-C, B-C-A, C-A-B).
-- Câu hỏi thêm cho ẩn số: "Bạn có để AI đọc tin nhắn nhóm chat của mình không? Vì sao?"
+Kịch bản dẫn nhập, nhiệm vụ hướng đích, lịch 20 phút, bảy hành vi, rescue questions, sáu quy tắc và khung tổng hợp bốn tầng được ghi đầy đủ trong [chặng-5-viec-can-lam.md](chặng-5-viec-can-lam.md).
 
-Tiêu điểm quan sát: thao tác đầu tiên, chỗ do dự trên 3 giây, có mở nguồn hay cảnh báo không, chỗ hiểu sai, số lần hỏi người điều phối, cách sửa khi AI sai, phương án chọn và điều chấp nhận đánh đổi.
+- Câu hỏi bối cảnh duy nhất: "Gần đây bạn có từng gặp khó khăn khi tổng hợp tiến độ phần việc của mình để báo cáo cho nhóm không?"
+- Nhiệm vụ chung: dùng từng phương án để lập báo cáo đúng ba cột Đã làm / Chưa làm / Đang vướng rồi gửi cho nhóm.
+- Ba phiên cần có thứ tự A-B-C, B-C-A và C-A-B để giảm ảnh hưởng thứ tự; ghi đúng thứ tự thực tế đã chạy trong từng feedback note.
+- Câu hỏi sau thử tập trung vào lựa chọn, khâu muốn tự làm/giao AI và điểm còn lo lắng. Hỏi riêng về việc AI đọc tin nhắn nhóm nếu cần kiểm tra ẩn số quyền riêng tư.
 
-Luật điều phối: người thử tự cầm chuột, cùng một nhiệm vụ cho cả ba, không giải thích nút, không lấp khoảng im lặng, không hỏi "bạn có thích không", khi bị hỏi cách dùng thì hỏi lại "Theo bạn nó nên hoạt động thế nào?".
+Khi tổng hợp, nhóm đối chiếu ba phiếu theo First Action, Major Breakdown, Control Taken, Selected Option và Key Trade-off; ghi pattern hoặc điểm đối lập, chốt đúng một Next Change, dẫn bằng chứng thực tế và nêu Still Unproven. Không dùng ba phiên để đưa ra kết luận thống kê hoặc tuyên bố sẵn sàng thương mại hóa.
 

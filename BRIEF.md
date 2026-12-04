@@ -1,6 +1,6 @@
 # Brief lab ngày 19: từ insight đến prototype
 
-Nhóm Đại, case 5 (ghi chú, gom việc từ ghi chú). Hạn nộp 23:59 ngày 3/12.
+Nhóm Đại, case 5 (ghi chú, gom việc từ ghi chú). Hạn nộp theo hướng dẫn lab: 23:59 thứ Sáu, ngày 4/12.
 
 Prototype cho nhóm (có tên A, B, C): https://claude.ai/artifact/MGW2K94DSxCLLHRdKNCEAd
 
@@ -144,13 +144,15 @@ Lượt của Nguyên (họp và ghi tiêu đề) không nằm trong tình huố
 
 ## 8. Cách chạy phiên thử (20 phút mỗi người)
 
-Mỗi người dẫn **người mình đã phỏng vấn ở ngày 17**, dùng link cho người thử (không hiện tên phương án), mỗi phiên một thứ tự:
+Mỗi thành viên dẫn người thử trực tiếp, dùng link không hiện tên phương án. Link hỗ trợ ba thứ tự luân phiên; hồ sơ của ba phiên đã ghi thứ tự A → B → C cho cả ba:
 
-| Phiên | Thứ tự | Link |
+| Phiên / thứ tự ghi trong feedback | Thứ tự | Link |
 |---|---|---|
-| 1 | A, B, C | https://claude.ai/artifact/FRZA441pvbXSDUk12gpyNa#s1 |
-| 2 | B, C, A | https://claude.ai/artifact/FRZA441pvbXSDUk12gpyNa#s2 |
-| 3 | C, A, B | https://claude.ai/artifact/FRZA441pvbXSDUk12gpyNa#s3 |
+| Tuấn | A, B, C | https://claude.ai/artifact/FRZA441pvbXSDUk12gpyNa#s1 |
+| Huy | A, B, C | https://claude.ai/artifact/FRZA441pvbXSDUk12gpyNa#s1 |
+| Nguyên | A, B, C | https://claude.ai/artifact/FRZA441pvbXSDUk12gpyNa#s1 |
+
+Các link `#s2` và `#s3` vẫn có sẵn để xoay thứ tự ở vòng kiểm chứng sau; ba phiên hiện tại chưa xoay vòng.
 
 - Phút 0 đến 2: câu bối cảnh.
 - Phút 2 đến 14: người thử tự làm cả ba phương án, khoảng 4 phút mỗi phương án.
@@ -165,19 +167,18 @@ Câu hỏi và luật điều phối nằm ở chặng 5 của [three-option-des
 |---|---|---|---|---|
 | Bùi Đức Tuấn | Cùng nhóm rà A/B/C | Sinh viên đã phỏng vấn ngày 17 (trực tiếp) | A, B, C (#s1) | Đã hoàn thành |
 | Bùi Gia Huy | Rà, đánh giá và góp ý cải tiến A/B/C theo app Ghi chú iPhone | Người đã phỏng vấn ngày 17 (trực tiếp) | A, B, C | Đã hoàn thành |
-| Đinh Trần Nguyên | Cùng nhóm rà A/B/C | Giả lập theo kịch bản Chặng 5 | A, B, C | Đã hoàn thành |
+| Đinh Trần Nguyên | Cùng nhóm rà A/B/C | Người thử trực tiếp; tình huống và dữ liệu trong prototype được giả lập theo kịch bản Chặng 5 | A, B, C | Đã hoàn thành |
 
 Code prototype do Claude dựng, và đã khai trong `ai-support-log.md`. "Phụ trách" nghĩa là người đó rà, góp ý và trả lời về phương án của mình.
 
-## 10. Dự đoán trước khi thử
+## 10. Dự đoán trước khi thử và kết quả sau thử
 
-B có vẻ khớp bằng chứng nhất vì ghép được việc đã ghi sẵn và chỉ ra chỗ thiếu. Đây là dự đoán. Next Change chỉ chốt sau khi ba người thử, và ba người chưa đủ để gọi là đã kiểm chứng.
+B có vẻ khớp bằng chứng nhất vì ghép được việc đã ghi sẵn và chỉ ra chỗ thiếu; đây là dự đoán trước phiên thử. Sau ba phiên trực tiếp, Tuấn và Huy chọn C, Nguyên chọn B. Mẫu nhỏ này giúp nhóm chọn một Next Change cho vòng sau, chưa chứng minh phương án nào tốt nhất hay có giá trị thị trường.
 
-## 11. Còn lại trước 23:59 ngày 3/12
+## 11. Trạng thái hoàn thành và phần còn lại
 
-1. Điền bảng phân công ở mục 9.
-2. Mỗi người chạy phiên thử và tự viết `prototype-feedback-MãHọcViên.md`.
-3. Cả nhóm điền `group-feedback-synthesis.md`: quy luật, đúng một Next Change, điều chưa chứng minh.
-4. README mục 4 (đóng góp từng người, tự viết) và mục 5 (dữ liệu thử, bài học).
-5. `ai-support-log.md`: điền cột "Nhóm sửa hoặc bác bỏ", thêm phần dùng AI của Huy và Nguyên.
-6. Gộp vào `main`, mỗi người dán link repo vào Lab Submission.
+- Ba phiếu feedback đã được điền; cả ba phiên (Tuấn, Huy, Nguyên) đều là kiểm thử trực tiếp. Bối cảnh và dữ liệu thử là giả lập theo kịch bản Chặng 5.
+- Bảng phân công và tổng hợp nhóm đã được cập nhật. Next Change là đề xuất vòng sau, chưa phải thay đổi đã triển khai hoặc kiểm chứng.
+- README mục 4 đã được điền theo các đóng góp được ghi trong brief, feedback notes và AI Support Log.
+- `ai-support-log.md` đã ghi các mục Claude của Tuấn, Antigravity của Huy, ChatGPT của Nguyên và lượt hỗ trợ Codex khi đối chiếu, hoàn thiện repo theo rubric.
+- Việc dán link repo vào Lab Submission là bước nộp ngoài repo; từng thành viên cần xác nhận đã làm.

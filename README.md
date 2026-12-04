@@ -26,11 +26,11 @@ Chi tiết ở [three-option-design-sheet.md](three-option-design-sheet.md).
 
 ### Bùi Đức Tuấn, 2A202603902
 
-Option phụ trách:
+Option phụ trách: Cùng nhóm rà soát A/B/C; chủ trì dựng và chỉnh prototype theo phản hồi của nhóm.
 
-Đóng góp vào Human–AI Decision Table:
+Đóng góp vào Human–AI Decision Table: Đề xuất các phương án và phân tích cách chia việc, mức tự trị, nguồn minh chứng và cơ chế kiểm soát; nhóm phản biện và chốt nội dung trong design sheet.
 
-Hỗ trợ đồng đội:
+Hỗ trợ đồng đội: Tổng hợp insight ngày 17 thành brief, dựng link prototype dùng chung và hỗ trợ tổng hợp các feedback note vào bảng bài học nhóm.
 
 ### Bùi Gia Huy, 2A202603525
 
@@ -42,11 +42,11 @@ Hỗ trợ đồng đội: Hỗ trợ nhóm khóa Hypothesis Problem; đề xu�
 
 ### Đinh Trần Nguyên, 2A202603517
 
-Option phụ trách:
+Option phụ trách: Cùng nhóm rà soát A/B/C; điều phối phiên thử trực tiếp đủ ba phương án.
 
-Đóng góp vào Human–AI Decision Table:
+Đóng góp vào Human–AI Decision Table: Rà soát các trụ cột Human–AI và góp ý về ranh giới giữa AI soạn nháp, người dùng duyệt và các điểm cần hỏi lại; nội dung thống nhất được ghi trong design sheet.
 
-Hỗ trợ đồng đội:
+Hỗ trợ đồng đội: Chỉnh kịch bản Chặng 5, gồm câu hỏi bối cảnh, nhiệm vụ chung và luật điều phối; ghi feedback note phiên mình và cung cấp dữ kiện để nhóm tổng hợp.
 
 ## 5. Dữ liệu kiểm thử và bài học
 
@@ -54,7 +54,7 @@ Hỗ trợ đồng đội:
 
 - [Bùi Đức Tuấn](prototype-feedback-2A202603902.md): thứ tự A, B, C; người thử chọn C, chấp nhận AI tham gia toàn bộ ghi chú để ít bước, lo AI xếp sai ghi chú cá nhân và API key.
 - [Bùi Gia Huy](prototype-feedback-2A202603525.md): thứ tự A, B, C (trực tiếp, người phỏng vấn Day 17); người thử chọn C vì tiện lợi, có nguồn kiểm chứng, nút tắt tự động/hoàn tác và AI biết hỏi chỗ phân vân, chấp nhận cho AI đọc tin; vướng ở A (rườm rà) và ban đầu không thấy điểm vào AI khi bấm vào "Tất cả ghi chú" ở C.
-- [Đinh Trần Nguyên](prototype-feedback-2A202603517.md): thứ tự A, B, C; người thử chọn B để giữ quyền kiểm soát, chấp nhận thêm bước chọn và rà bản nháp.
+- [Đinh Trần Nguyên](prototype-feedback-2A202603517.md): thử trực tiếp với người thử; bối cảnh 9:00, deadline và dữ liệu mẫu được giả lập theo kịch bản. Người thử chọn B để giữ quyền kiểm soát, chấp nhận thêm bước chọn và rà bản nháp.
 
 ### Tổng hợp 3 phiên, Next Change và Still Unproven
 

@@ -2,7 +2,7 @@
 
 Người điều phối: Đinh Trần Nguyên, 2A202603517
 
-Tester và bối cảnh: Sinh viên/thành viên nhóm Marketing (giả lập theo kịch bản Chặng 5: 9:00 sáng thứ Năm 3/12, hạn nộp báo cáo tiến độ phần việc trước 12:00 trưa vào nhóm Zalo Marketing; dữ liệu gồm 16 ghi chú hỗn hợp từ ghi chú chữ, ảnh chụp bảng phân công, ghi âm, Zalo, Messenger, Discord trong app Ghi chú trên điện thoại; hình thức: chạy thử đủ 3 phương án và ghi nhận theo góc nhìn nghiệm thu mảnh kim cương phải của Double Diamond).
+Tester và bối cảnh: Sinh viên/thành viên nhóm Marketing. Phiên thử được thực hiện trực tiếp với người thử; chỉ bối cảnh 9:00 sáng thứ Năm 3/12, hạn nộp trước 12:00 và 16 ghi chú hỗn hợp là tình huống/dữ liệu mẫu giả lập theo kịch bản Chặng 5. Người thử chạy đủ 3 phương án trên app Ghi chú điện thoại.
 
 Thứ tự thử A/B/C: A → B → C
 
