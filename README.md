@@ -34,11 +34,11 @@ Hỗ trợ đồng đội:
 
 ### Bùi Gia Huy, 2A202603525
 
-Option phụ trách: Rà soát, đánh giá và góp ý cải thiện chung cả 3 phương án A/B/C (gợi ý chuyển prototype theo hướng app Ghi chú của iPhone và cải thiện các tính năng sẵn có).
+Option phụ trách: Tham gia rà soát, đánh giá và góp ý cải thiện chung cả 3 phương án A/B/C; đề xuất mô phỏng theo giao diện ứng dụng Ghi chú của iPhone để cải tiến prototype.
 
-Đóng góp vào Human–AI Decision Table: Phác thảo khung bảng Human–AI Decision Table để cả nhóm đọc, rà soát và góp ý hoàn thiện.
+Đóng góp vào Human–AI Decision Table: Phác thảo khung bảng Human–AI Decision Table cho cả nhóm đọc và góp ý hoàn thiện.
 
-Hỗ trợ đồng đội: Hỗ trợ nhóm khóa Hypothesis Problem, gợi ý chỉnh sửa prototype dựa trên ứng dụng Ghi chú của iPhone, đánh giá và cải thiện các tính năng sẵn có, và điều phối phiên thử trực tiếp với người phỏng vấn Day 17.
+Hỗ trợ đồng đội: Hỗ trợ nhóm khóa Hypothesis Problem; đề xuất cải tiến prototype dựa trên ứng dụng Ghi chú của iPhone; đánh giá và góp ý hoàn thiện một số tính năng có sẵn trong prototype.
 
 ### Đinh Trần Nguyên, 2A202603517
 
@@ -53,7 +53,7 @@ Hỗ trợ đồng đội:
 ### Phiên của từng người
 
 - [Bùi Đức Tuấn](prototype-feedback-2A202603902.md): thứ tự A, B, C; người thử chọn C, chấp nhận AI tham gia toàn bộ ghi chú để ít bước, lo AI xếp sai ghi chú cá nhân và API key.
-- [Bùi Gia Huy](prototype-feedback-2A202603525.md): thứ tự A, B, C; người thử (Day 17, thử trực tiếp) chọn C vì tiện lợi, có nguồn kiểm chứng, nút tắt tự động/hoàn tác và AI biết hỏi chỗ phân vân, chấp nhận cho AI đọc tin nhắn vì không có thông tin bảo mật; vướng ở A (rườm rà) và ban đầu không thấy điểm vào AI khi bấm vào "Tất cả ghi chú" ở C.
+- [Bùi Gia Huy](prototype-feedback-2A202603525.md): thứ tự A, B, C (trực tiếp, người phỏng vấn Day 17); người thử chọn C vì tiện lợi, có nguồn kiểm chứng, nút tắt tự động/hoàn tác và AI biết hỏi chỗ phân vân, chấp nhận cho AI đọc tin; vướng ở A (rườm rà) và ban đầu không thấy điểm vào AI khi bấm vào "Tất cả ghi chú" ở C.
 - [Đinh Trần Nguyên](prototype-feedback-2A202603517.md): thứ tự A, B, C; người thử chọn B để giữ quyền kiểm soát, chấp nhận thêm bước chọn và rà bản nháp.
 
 ### Tổng hợp 3 phiên, Next Change và Still Unproven

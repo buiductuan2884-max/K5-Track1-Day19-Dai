@@ -159,13 +159,13 @@ Mỗi người dẫn **người mình đã phỏng vấn ở ngày 17**, dùng l
 
 Câu hỏi và luật điều phối nằm ở chặng 5 của [three-option-design-sheet.md](three-option-design-sheet.md). Bấm "Đặt lại" ở thanh trên trước mỗi người thử mới.
 
-## 9. Phân công (chưa chốt)
+## 9. Phân công
 
 | Thành viên | Phụ trách phương án | Người thử (đã phỏng vấn ngày 17) | Thứ tự | Giờ hẹn |
 |---|---|---|---|---|
-| Bùi Đức Tuấn | | | | |
-| Bùi Gia Huy | Rà soát & góp ý A/B/C | Người đã phỏng vấn ngày 17 (trực tiếp) | A, B, C | Đã hoàn thành |
-| Đinh Trần Nguyên | | | | |
+| Bùi Đức Tuấn | Cùng nhóm rà A/B/C | Sinh viên đã phỏng vấn ngày 17 (trực tiếp) | A, B, C (#s1) | Đã hoàn thành |
+| Bùi Gia Huy | Rà, đánh giá và góp ý cải tiến A/B/C theo app Ghi chú iPhone | Người đã phỏng vấn ngày 17 (trực tiếp) | A, B, C | Đã hoàn thành |
+| Đinh Trần Nguyên | Cùng nhóm rà A/B/C | Giả lập theo kịch bản Chặng 5 | A, B, C | Đã hoàn thành |
 
 Code prototype do Claude dựng, và đã khai trong `ai-support-log.md`. "Phụ trách" nghĩa là người đó rà, góp ý và trả lời về phương án của mình.
 
