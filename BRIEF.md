@@ -164,7 +164,7 @@ Câu hỏi và luật điều phối nằm ở chặng 5 của [three-option-des
 | Thành viên | Phụ trách phương án | Người thử (đã phỏng vấn ngày 17) | Thứ tự | Giờ hẹn |
 |---|---|---|---|---|
 | Bùi Đức Tuấn | | | | |
-| Bùi Gia Huy | | | | |
+| Bùi Gia Huy | Rà soát & góp ý A/B/C | Người đã phỏng vấn ngày 17 (trực tiếp) | A, B, C | Đã hoàn thành |
 | Đinh Trần Nguyên | | | | |
 
 Code prototype do Claude dựng, và đã khai trong `ai-support-log.md`. "Phụ trách" nghĩa là người đó rà, góp ý và trả lời về phương án của mình.
