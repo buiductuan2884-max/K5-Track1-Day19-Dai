@@ -26,11 +26,11 @@ Chi tiết ở [three-option-design-sheet.md](three-option-design-sheet.md).
 
 ### Bùi Đức Tuấn, 2A202603902
 
-Option phụ trách: Cùng nhóm rà soát A/B/C; chủ trì dựng và chỉnh prototype theo phản hồi của nhóm.
+Option phụ trách: Cả ba phương án A/B/C. Chốt luồng và hình thức prototype (một tính năng trong app Ghi chú, chạy trên một điện thoại), chốt bản cho người thử không lộ tên phương án, điều phối phiên thử #s1 với người đã phỏng vấn ở Day 17.
 
-Đóng góp vào Human–AI Decision Table: Đề xuất các phương án và phân tích cách chia việc, mức tự trị, nguồn minh chứng và cơ chế kiểm soát; nhóm phản biện và chốt nội dung trong design sheet.
+Đóng góp vào Human–AI Decision Table: Chốt gộp giả thuyết A và B, tình huống báo cáo 3 cột. Chốt hướng 2 (AI soạn khi được gọi, hỏi lại Minh) chỉ dùng ở B, thêm hướng 7 (chuyển cho người) vào Parking Lot. Yêu cầu C phải tự tách việc cá nhân, ghi chú trộn và xử lý hạn đã qua, không gửi việc cá nhân lên nhóm.
 
-Hỗ trợ đồng đội: Tổng hợp insight ngày 17 thành brief, dựng link prototype dùng chung và hỗ trợ tổng hợp các feedback note vào bảng bài học nhóm.
+Hỗ trợ đồng đội: Tạo repo và mời Huy, Nguyên; viết brief cho nhóm (insight, giả thuyết, tiêu chí chọn giải pháp); đăng link prototype cho nhóm và cho người thử; gộp nhánh của các bạn vào main.
 
 ### Bùi Gia Huy, 2A202603525
 
